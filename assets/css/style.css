@@ -7,6 +7,8 @@
   --rule: #bcb19b;
   --accent: #76513b;
   --soft: #eee8d8;
+  --radius-squircle: 24px;
+  --radius-control: 10px;
   --sans: "DM Sans", Arial, sans-serif;
   --serif: "Libre Baskerville", Georgia, serif;
 }
@@ -51,6 +53,8 @@ a:hover {
   padding: clamp(30px, 5vw, 48px) clamp(26px, 6vw, 64px);
   background: var(--paper);
   border: 1px solid rgba(71, 58, 38, 0.12);
+  border-radius: var(--radius-squircle);
+  corner-shape: squircle;
   box-shadow: 0 10px 30px rgba(72, 54, 34, 0.11);
 }
 
@@ -74,18 +78,24 @@ a:hover {
 }
 
 .languages a {
+  display: inline-block;
+  padding: 3px 7px;
+  border-radius: var(--radius-control);
+  corner-shape: squircle;
   color: var(--muted);
 }
 
 .languages a[aria-current="page"] {
   color: var(--ink);
-  border-bottom: 1px solid var(--accent);
+  background: var(--soft);
 }
 
 .download {
-  padding: 0 0 2px;
-  border: 0;
-  border-bottom: 1px solid var(--accent);
+  padding: 7px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-control);
+  corner-shape: squircle;
+  background: var(--soft);
   line-height: 1;
   transition: color 0.15s ease, border-color 0.15s ease;
 }
